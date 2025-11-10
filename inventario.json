@@ -1,0 +1,24 @@
+[
+    {
+        "tipo": "Electronico",
+        "nombre": "Laptop Lenovo",
+        "precio": 15000,
+        "cantidad": 5,
+        "garantia": 24
+    },
+    {
+        "tipo": "Alimento",
+        "nombre": "Leche deslactosada",
+        "precio": 25,
+        "cantidad": 100,
+        "fecha_caducidad": "2025-02-15"
+    },
+    {
+        "tipo": "Ropa",
+        "nombre": "Camisa de algodón",
+        "precio": 350,
+        "cantidad": 20,
+        "talla": "M",
+        "material": "Algodón"
+    }
+]
